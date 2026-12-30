@@ -17,8 +17,8 @@ SKILL_DIR = Path(__file__).resolve().parent.parent
 LOCAL_MANIFEST = SKILL_DIR / "references" / "manifest.json"
 CACHE_DIR = Path("/tmp/gemchan-dccon-cache")
 MANIFEST_URLS = [
-    "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/manifest.json",
     "https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/manifest.json",
+    "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/manifest.json",
 ]
 
 

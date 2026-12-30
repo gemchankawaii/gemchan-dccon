@@ -20,8 +20,8 @@
   'use strict';
 
   const MANIFEST_URLS = [
-    'https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/manifest.json',
     'https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/manifest.json',
+    'https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/manifest.json',
   ];
   const CACHE_KEY = 'gemchan_dccon_manifest_v1';
   const SIZE_KEY = 'gemchan_dccon_size_v1';

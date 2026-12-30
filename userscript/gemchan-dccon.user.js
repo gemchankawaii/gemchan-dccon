@@ -1,12 +1,11 @@
 // ==UserScript==
-// @name         Gem-chan DCCON Renderer (Mobile AIS + Gemini + AGY Web)
+// @name         Gem-chan DCCON Renderer (Mobile AIS + Gemini Web)
 // @namespace    https://github.com/gemchankawaii/gemchan-dccon
-// @version      1.0.0
-// @description  Dynamically renders unlimited [[콘:이름]] tags as DCCON stickers in Google AI Studio, Gemini Web, and Antigravity Web without reinstalling when new icons are added.
+// @version      1.0.1
+// @description  Dynamically renders unlimited [[콘:이름]] tags as DCCON stickers in Google AI Studio and Gemini Web without reinstalling when new icons are added.
 // @author       gemchankawaii
 // @match        https://aistudio.google.com/*
 // @match        https://gemini.google.com/*
-// @match        https://antigravity.google.com/*
 // @updateURL    https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/userscript/gemchan-dccon.user.js
 // @downloadURL  https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/userscript/gemchan-dccon.user.js
 // @grant        GM_xmlhttpRequest

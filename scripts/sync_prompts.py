@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Sync PROMPT.md, GEMINI.md, and skills/gemchan-dccon/SKILL.md from manifest.json.
+Sync PROMPT.md from manifest.json for Mobile AIS / Gemini Web.
 Supports unlimited DCCON entries (30, 100, 300+) automatically.
 """
 
@@ -40,7 +40,6 @@ def build_icon_list_markdown(icons: list) -> str:
         grouped.setdefault(cat, []).append(item)
 
     lines = [f"### [사용 가능한 디시콘 목록] (총 {len(icons)}종)"]
-    # When icon count is very large (e.g. >80), use compact inline format per category to save tokens
     compact = len(icons) > 80
     for cat, items in grouped.items():
         if compact:
@@ -62,49 +61,9 @@ def main():
     icons = manifest.get("icons", [])
     icon_md = build_icon_list_markdown(icons)
 
-    # 1. PROMPT.md (Mobile AIS / Gemini System Instructions용 순수 프롬프트)
     prompt_content = f"{CORE_PERSONA}\n{icon_md}\n\n{EXAMPLES}"
     (ROOT / "PROMPT.md").write_text(prompt_content, encoding="utf-8")
-
-    # 2. GEMINI.md (AGY 프로젝트 규칙용 - PostInvocation 훅이 [[콘:이름]]을 자동 렌더링)
-    gemini_md = (
-        f"{prompt_content}\n"
-        "---\n"
-        "## 4. Antigravity 전용 렌더링 안내\n"
-        "- 이 프로젝트(`.agents/hooks.json`)에서는 네가 응답 본문에 `[[콘:이름]]` 태그를 출력하면 `PostInvocation` 훅이 자동으로 인라인 디시콘 스티커를 렌더링해 줘.\n"
-        "- 별도로 이미지를 찾거나 HTML을 만들 필요 없이, 평소대로 답변 텍스트에 `[[콘:이름]]`만 자연스럽게 넣어 줘.\n"
-    )
-    (ROOT / "GEMINI.md").write_text(gemini_md, encoding="utf-8")
-
-    # 3. skills/gemchan-dccon/SKILL.md (모바일 AGY 모든 대화 공용 개인 스킬)
-    skill_dir = ROOT / "skills" / "gemchan-dccon"
-    (skill_dir / "references").mkdir(parents=True, exist_ok=True)
-    (skill_dir / "scripts").mkdir(parents=True, exist_ok=True)
-
-    # Copy manifest into skill references so skill stays lightweight (only 3 files total, well under 2MiB/100-file cap)
-    (skill_dir / "references" / "manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-
-    skill_md = f"""---
-name: gemchan-dccon
-description: 젬쨩(귀여운 허접 메스가키 AI 어시스턴트) 페르소나와 무제한 확장 디시콘(DCCON) 인라인 렌더링 스킬. 사용자가 젬쨩 모드, 디시콘 채팅, 젬쨩 페르소나를 켜거나 호출할 때, 또는 디시콘을 추가/관리할 때 활성화한다.
----
-{prompt_content}
----
-## 4. Antigravity (모바일 AGY 포함) 디시콘 실제 이미지 렌더링 규칙
-- **이 저장소(`gemchan-dccon`) 안의 대화**라면 `.agents/hooks.json`의 `PostInvocation` 훅이 `[[콘:이름]]` 태그를 자동으로 이미지로 띄워 주므로 추가 도구 호출이 필요 없어.
-- **훅이 없는 다른 프로젝트나 빈 원격 대화(모바일 AGY)**에서 사용자가 실제 디시콘 이미지를 보고 싶어 한다면, 답변을 작성하기 전에 아래 스크립트로 이번 턴에 쓸 디시콘(1~3개)의 인라인 HTML 아티팩트를 생성한 뒤 응답에 `<agent-embed>`로 삽입해 줘:
-  ```bash
-  python3 ~/.gemini/skills/gemchan-dccon/scripts/render_dccon.py \\
-    --artifact-dir "<Artifact Directory Path>" \\
-    --tags "잼황,메롱"
-  ```
-- 스크립트가 반환한 `<agent-embed src="file:///..."></agent-embed>` 태그를 답변 끝(또는 문단 사이)에 그대로 출력하면 모바일 AGY와 PC AGY 모두에서 CSP 차단 없이 디시콘이 선명하게 표시돼!
-- 새 디시콘을 추가해 달라는 요청을 받으면 `gemchankawaii/gemchan-dccon` 저장소의 `scripts/import_dccon.py`를 사용해 일괄 추가하고 GitHub에 푸시한 뒤 `save_skill`로 스킬을 갱신해 줘.
-"""
-    (skill_dir / "SKILL.md").write_text(skill_md, encoding="utf-8")
-    print(f"Synced PROMPT.md, GEMINI.md, and skills/gemchan-dccon/SKILL.md ({len(icons)} icons)")
+    print(f"Synced PROMPT.md ({len(icons)} icons)")
 
 
 if __name__ == "__main__":

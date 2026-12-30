@@ -22,26 +22,43 @@ MANIFEST_URLS = [
 ]
 
 
+def parse_ver(v: str) -> tuple[int, ...]:
+    try:
+        return tuple(int(x) for x in str(v).split("."))
+    except Exception:
+        return (0,)
+
+
 def load_manifest(refresh: bool = False) -> dict:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     cached_manifest = CACHE_DIR / "manifest.json"
+    repo_manifest = Path.home() / "gemchankawaii" / "gemchan-dccon" / "manifest.json"
 
-    if refresh or not cached_manifest.exists():
+    candidates = []
+    for p in (repo_manifest, LOCAL_MANIFEST, cached_manifest):
+        if p.exists():
+            try:
+                candidates.append(json.loads(p.read_text(encoding="utf-8")))
+            except Exception:
+                pass
+
+    if refresh or not candidates:
         for url in MANIFEST_URLS:
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "gemchan-dccon-skill/1.0"})
                 with urllib.request.urlopen(req, timeout=6) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                     cached_manifest.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-                    return data
+                    candidates.append(data)
+                    break
             except Exception:
                 continue
 
-    if cached_manifest.exists():
-        return json.loads(cached_manifest.read_text(encoding="utf-8"))
-    if LOCAL_MANIFEST.exists():
-        return json.loads(LOCAL_MANIFEST.read_text(encoding="utf-8"))
-    raise FileNotFoundError("Could not load manifest.json locally or from CDN.")
+    if not candidates:
+        raise FileNotFoundError("Could not load manifest.json locally or from CDN.")
+    # Pick highest version / largest icon set
+    candidates.sort(key=lambda m: (parse_ver(m.get("version", "0")), len(m.get("icons", []))), reverse=True)
+    return candidates[0]
 
 
 def fetch_icon_bytes(file_name: str, manifest: dict) -> bytes:
@@ -91,14 +108,20 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="Force refresh manifest from CDN")
     args = parser.parse_args()
 
-    manifest = load_manifest(refresh=args.refresh)
-    lookup = {}
-    for it in manifest.get("icons", []):
-        lookup[it["name"].strip()] = it
-        for alias in it.get("aliases") or []:
-            lookup[alias.strip()] = it
+    def build_lookup(m):
+        lk = {}
+        for it in m.get("icons", []):
+            lk[it["name"].strip()] = it
+            for alias in it.get("aliases") or []:
+                lk[alias.strip()] = it
+        return lk
 
+    manifest = load_manifest(refresh=args.refresh)
+    lookup = build_lookup(manifest)
     req_tags = [t.strip() for t in args.tags.split(",") if t.strip()][:3]
+    if not args.refresh and any(t not in lookup for t in req_tags):
+        manifest = load_manifest(refresh=True)
+        lookup = build_lookup(manifest)
     items_html = []
     used = []
     for t in req_tags:

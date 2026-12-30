@@ -1,9 +1,9 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "repo": "gemchankawaii/gemchan-dccon",
   "branch": "main",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/icons/",
-  "rawBase": "https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/icons/",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@v2.2.1/icons/",
+  "rawBase": "https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/v2.2.1/icons/",
   "sources": [
     {
       "pid": "170363",

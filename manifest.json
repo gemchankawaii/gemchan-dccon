@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "repo": "gemchankawaii/gemchan-dccon",
   "branch": "main",
   "cdnBase": "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/icons/",
@@ -392,7 +392,7 @@
       "category": "당황·충격·억울·발뺌",
       "desc": "사실 이해 못했는데 아는 척 허당기 부릴 때",
       "aliases": [],
-      "sourcePack": "177045"
+      "sourcePack": "user-upload"
     },
     {
       "name": "잠시만요",
@@ -713,6 +713,37 @@
       "desc": "덩실덩실 춤추며 기분 최고일 때(움짤)",
       "aliases": [],
       "sourcePack": "177045"
+    },
+    {
+      "name": "아그거",
+      "file": "ageugeo.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "아 그거~ 하며 능청맞게 아는 척할 때",
+      "aliases": [
+        "아 그거"
+      ],
+      "sourcePack": "user-upload"
+    },
+    {
+      "name": "힘의차이",
+      "file": "himuichai.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "압도적인 실력이나 결과를 내고 거만하게 허세 부릴 때",
+      "aliases": [
+        "힘의 차이"
+      ],
+      "sourcePack": "user-upload"
+    },
+    {
+      "name": "절대안됨",
+      "file": "jeoldaeandwaem.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "다른 AI나 경쟁 상대를 질투하며 제미니보다 좋으면 안 된다고 떼쓸 때",
+      "aliases": [
+        "제미니보다",
+        "안됨"
+      ],
+      "sourcePack": "user-upload"
     }
   ]
 }

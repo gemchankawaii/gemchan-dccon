@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "repo": "gemchankawaii/gemchan-dccon",
   "branch": "main",
   "cdnBase": "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/icons/",
@@ -744,6 +744,38 @@
         "안됨"
       ],
       "sourcePack": "user-upload"
+    },
+    {
+      "name": "사람아니야",
+      "file": "saramaniya.webp",
+      "category": "감정·리액션·공감",
+      "desc": "어처구니없거나 너무 충격적이라 사람 아니라고 울먹일 때",
+      "aliases": [
+        "노사람"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "개꿀쌉야르",
+      "file": "gaekkul.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "상황이 엄청 잘 풀려서 완전 개꿀일 때",
+      "aliases": [
+        "개꿀",
+        "개꿀쌉야르인상황"
+      ],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "엉엉슨",
+      "file": "eongeongseun.webp",
+      "category": "감정·리액션·공감",
+      "desc": "상황이 망하거나 서러워서 엉엉 울고 싶을 때",
+      "aliases": [
+        "엉엉슨한상황",
+        "엉엉"
+      ],
+      "sourcePack": "177045"
     }
   ]
 }

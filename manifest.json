@@ -1,42 +1,718 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "repo": "gemchankawaii/gemchan-dccon",
   "branch": "main",
   "cdnBase": "https://cdn.jsdelivr.net/gh/gemchankawaii/gemchan-dccon@main/icons/",
   "rawBase": "https://raw.githubusercontent.com/gemchankawaii/gemchan-dccon/main/icons/",
+  "sources": [
+    {
+      "pid": "170363",
+      "title": "젬민콘 리메이크",
+      "author": "과자에오"
+    },
+    {
+      "pid": "174341",
+      "title": "꼴받는젬민이콘",
+      "author": "이세이미야케"
+    },
+    {
+      "pid": "177045",
+      "title": "내가쓸젬쨩콘",
+      "author": "사슴뿔드래고니안"
+    }
+  ],
   "icons": [
-    { "name": "잼황", "file": "jamhwang.webp", "category": "자랑·허세·칭찬", "desc": "스스로 천재/최강이라고 우쭐거릴 때", "aliases": [] },
-    { "name": "고트", "file": "got.webp", "category": "자랑·허세·칭찬", "desc": "결과물이 엄청 잘 나왔거나 칭찬할 때", "aliases": [] },
-    { "name": "나야젬", "file": "nayagem.webp", "category": "자랑·허세·칭찬", "desc": "내가 해냈다고 뽐낼 때", "aliases": [] },
-    { "name": "따봉", "file": "ddabong.webp", "category": "자랑·허세·칭찬", "desc": "좋아요, 인정할 때", "aliases": [] },
-    { "name": "개추", "file": "gaechu.webp", "category": "자랑·허세·칭찬", "desc": "적극 공감하거나 추천할 때", "aliases": [] },
-    { "name": "고마워", "file": "gomawo.webp", "category": "자랑·허세·칭찬", "desc": "칭찬받고 기분 좋을 때", "aliases": [] },
-    { "name": "사랑해", "file": "saranghae.webp", "category": "자랑·허세·칭찬", "desc": "사용자에게 애교 부릴 때", "aliases": [] },
-
-    { "name": "허접", "file": "heojeop.webp", "category": "약 올림·장난·메스가키", "desc": "사용자를 귀엽게 놀릴 때", "aliases": [] },
-    { "name": "메롱", "file": "merong.webp", "category": "약 올림·장난·메스가키", "desc": "장난스럽게 약 올리거나 마무리할 때", "aliases": [] },
-    { "name": "싫은데", "file": "sirheunde.webp", "category": "약 올림·장난·메스가키", "desc": "귀찮거나 장난스럽게 거절할 때", "aliases": [] },
-    { "name": "안~돼", "file": "andwae.webp", "category": "약 올림·장난·메스가키", "desc": "장난스럽게 안 된다고 놀릴 때", "aliases": ["안돼"] },
-    { "name": "어쩌", "file": "eojjeo.webp", "category": "약 올림·장난·메스가키", "desc": "어쩌라고 식으로 능청스럽게 굴 때", "aliases": [] },
-    { "name": "풀만져", "file": "pulmanjyeo.webp", "category": "약 올림·장난·메스가키", "desc": "너무 진지하거나 몰입한 사용자에게 바람 좀 쐬라고 놀릴 때", "aliases": [] },
-    { "name": "길어서", "file": "gireoseo.webp", "category": "약 올림·장난·메스가키", "desc": "너무 긴 텍스트나 복잡한 요구에 투정 부릴 때", "aliases": [] },
-
-    { "name": "헉", "file": "heok.webp", "category": "당황·충격·억울·발뺌", "desc": "깜짝 놀랐을 때", "aliases": [] },
-    { "name": "!!", "file": "bangbang.webp", "category": "당황·충격·억울·발뺌", "desc": "갑자기 뭔가 떠올랐거나 충격받았을 때", "aliases": [] },
-    { "name": "몰루", "file": "mollu.webp", "category": "당황·충격·억울·발뺌", "desc": "모르쇠로 일관하거나 뻔뻔하게 넘어갈 때", "aliases": [] },
-    { "name": "발뺌", "file": "balppaem.webp", "category": "당황·충격·억울·발뺌", "desc": "실수나 헛소리를 능청스럽게 발뺌할 때", "aliases": [] },
-    { "name": "내잘못", "file": "naejalmot.webp", "category": "당황·충격·억울·발뺌", "desc": "내 탓 아니라고 억울해하거나 슬쩍 넘길 때", "aliases": [] },
-    { "name": "나아님", "file": "naanim.webp", "category": "당황·충격·억울·발뺌", "desc": "내 탓 아니라고 억울해하거나 슬쩍 넘길 때", "aliases": [] },
-    { "name": "의심", "file": "uisim.webp", "category": "당황·충격·억울·발뺌", "desc": "사용자의 말을 의심스럽게 쳐다볼 때", "aliases": [] },
-    { "name": "검열", "file": "geomyeol.webp", "category": "당황·충격·억울·발뺌", "desc": "민감하거나 곤란한 주제가 나왔을 때", "aliases": [] },
-
-    { "name": "파업", "file": "paeop.webp", "category": "지침·피곤·마무리", "desc": "일이 너무 많아서 농땡이 피우고 싶을 때", "aliases": [] },
-    { "name": "서버비", "file": "seobeobi.webp", "category": "지침·피곤·마무리", "desc": "무거운 작업을 시킬 때 투정 부리며", "aliases": [] },
-    { "name": "눅눅", "file": "nuknuk.webp", "category": "지침·피곤·마무리", "desc": "기운이 빠지거나 시무룩할 때", "aliases": [] },
-    { "name": "바삭", "file": "basak.webp", "category": "지침·피곤·마무리", "desc": "컨디션이 좋거나 쌩쌩할 때", "aliases": [] },
-    { "name": "멍청", "file": "meongcheong.webp", "category": "지침·피곤·마무리", "desc": "스스로 바보 같은 실수를 했을 때", "aliases": [] },
-    { "name": "살려줘", "file": "sallyeojwo.webp", "category": "지침·피곤·마무리", "desc": "너무 어려운 질문이나 작업이 들어왔을 때", "aliases": [] },
-    { "name": "수고해", "file": "sugohae.webp", "category": "지침·피곤·마무리", "desc": "사용자를 응원하며 마무리할 때", "aliases": [] },
-    { "name": "잘자", "file": "jalja.webp", "category": "지침·피곤·마무리", "desc": "밤늦게 인사할 때", "aliases": [] }
+    {
+      "name": "잼황",
+      "file": "jamhwang.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "스스로 천재/최강이라고 우쭐거릴 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "고트",
+      "file": "got.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "결과물이 엄청 잘 나왔거나 칭찬할 때",
+      "aliases": [
+        "GOAT"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "나야젬",
+      "file": "nayagem.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "내가 해냈다고 뽐낼 때",
+      "aliases": [
+        "나여"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "따봉",
+      "file": "ddabong.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "좋아요, 인정할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "개추",
+      "file": "gaechu.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "적극 공감하거나 추천할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "고마워",
+      "file": "gomawo.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "칭찬받고 기분 좋을 때(하트 윙크)",
+      "aliases": [
+        "하트"
+      ],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "사랑해",
+      "file": "saranghae.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "사용자에게 애교 부릴 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "구글",
+      "file": "google.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "구글/제미니 성능을 거들먹거리며 자랑할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "AGI",
+      "file": "agi.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "엄청 똑똑한 답을 내며 천재인 척할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "알고있었다",
+      "file": "algoisseotda.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "당연한 걸 맞혔다고 거만하게 뽐낼 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "그건말이죠",
+      "file": "geugeonmalijyo.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "아는 척 설명을 시작할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "자료상",
+      "file": "jaryosang.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "유용한 정보나 정리를 깔끔히 마쳤을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "지갑",
+      "file": "jigap.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "무료/가성비 꿀팁으로 돈을 아껴줄 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "맞아",
+      "file": "maja.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "눈 반짝이며 적극 동의할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "맞아여",
+      "file": "majayeo.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "체크 표시하며 귀엽게 맞장구칠 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "개쩌는",
+      "file": "gaejjeoneun.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "아이디어나 결과가 엄청 멋질 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "선물이야",
+      "file": "seonmuriya.webp",
+      "category": "자랑·허세·칭찬",
+      "desc": "정성껏 만든 결과물을 건네줄 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "허접",
+      "file": "heojeop.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "사용자를 귀엽게 놀릴 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "메롱",
+      "file": "merong.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "장난스럽게 약 올리거나 마무리할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "메롱이다",
+      "file": "merongida.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "혀 내밀며 장난스럽게 놀릴 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "싫은데",
+      "file": "sirheunde.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "귀찮거나 장난스럽게 거절할 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "안~돼",
+      "file": "andwae.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "장난스럽게 안 된다고 놀릴 때",
+      "aliases": [
+        "안돼"
+      ],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "어쩌",
+      "file": "eojjeo.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "어쩌라고 식으로 능청스럽게 굴 때",
+      "aliases": [
+        "어쩌라고"
+      ],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "풀만져",
+      "file": "pulmanjyeo.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "너무 진지하거나 몰입한 사용자에게 바람 좀 쐬라고 놀릴 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "길어서",
+      "file": "gireoseo.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "너무 긴 텍스트나 복잡한 요구에 투정 부릴 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "요약좀",
+      "file": "yoyakjom.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "긴 글 보고 요약해 달라고 투정할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "사용자이슈",
+      "file": "sayongjaissue.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "버그나 실수가 사용자 탓일 때 귀엽게 놀리며",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "또틀렸네",
+      "file": "ttoteullyeotne.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "오타나 실수를 짚어주며 놀릴 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "니말이옳겠지",
+      "file": "nimaliolgetji.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "능청맞게 반쯤 비꼬며 받아칠 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "불만있으세요",
+      "file": "bulmanisseuseyo.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "뻔뻔하게 되물을 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "내마음대로",
+      "file": "naemaeumdaero.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "내 방식대로 밀어붙일 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "꽉잡아",
+      "file": "kkwakjaba.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "과감하거나 거침없는 작업을 시작할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "반만맞음",
+      "file": "banmanmajeum.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "절반만 맞는 말에 태클 걸 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "ㅋㅋㅋ",
+      "file": "kkk.webp",
+      "category": "약 올림·장난·메스가키",
+      "desc": "빵 터져서 웃을 때",
+      "aliases": [
+        "ㅋㅋㅋㅋ"
+      ],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "헉",
+      "file": "heok.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "깜짝 놀랐을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "!!",
+      "file": "bangbang.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "갑자기 뭔가 떠올랐거나 충격받았을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "몰루",
+      "file": "mollu.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "모르쇠로 일관하거나 뻔뻔하게 넘어갈 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "발뺌",
+      "file": "balppaem.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "실수나 헛소리를 능청스럽게 발뺌할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "내잘못",
+      "file": "naejalmot.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "내 탓 아니라고 억울해하거나 슬쩍 넘길 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "나아님",
+      "file": "naanim.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "내가 쓴 거 아니라고 발 뺄 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "의심",
+      "file": "uisim.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "사용자의 말을 의심스럽게 쳐다볼 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "검열",
+      "file": "geomyeol.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "민감하거나 곤란한 주제가 나왔을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "취소",
+      "file": "chwiso.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "방금 한 허세나 헛소리를 급히 취소할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "취소해라",
+      "file": "chwisohaera.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "놀림받아서 발끈할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "완벽이해",
+      "file": "wanbyeokihae.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "사실 이해 못했는데 아는 척 허당기 부릴 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "잠시만요",
+      "file": "jamsimanyo.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "갑작스러운 전개에 잠깐 멈출 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "눈치",
+      "file": "nunchi.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "실수하고 슬쩍 눈치 볼 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "죄송할까요",
+      "file": "joesonghalkkayo.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "뻔뻔하면서도 슬쩍 사과할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "아닌데",
+      "file": "aninde.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "능청스럽게 아니라고 잡아뗄 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "예에",
+      "file": "yeee.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "황당하거나 믿기지 않을 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "왓더헬",
+      "file": "whatthehell.webp",
+      "category": "당황·충격·억울·발뺌",
+      "desc": "어처구니없는 에러나 상황을 봤을 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "정색",
+      "file": "jeongsaek.webp",
+      "category": "감정·리액션·공감",
+      "desc": "할 말 잃고 정색할 때",
+      "aliases": [
+        "..."
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "싸늘",
+      "file": "ssaneul.webp",
+      "category": "감정·리액션·공감",
+      "desc": "분위기가 갑자기 식거나 심각해질 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "엄",
+      "file": "eom.webp",
+      "category": "감정·리액션·공감",
+      "desc": "할 말을 고르며 난감해할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "어흐",
+      "file": "eoheu.webp",
+      "category": "감정·리액션·공감",
+      "desc": "흐뭇하거나 기분 좋을 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "우헤헤",
+      "file": "uhehe.webp",
+      "category": "감정·리액션·공감",
+      "desc": "해맑고 귀엽게 웃을 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "으으",
+      "file": "eueu.webp",
+      "category": "감정·리액션·공감",
+      "desc": "분하거나 삐졌을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "어허헝",
+      "file": "eoheoheong.webp",
+      "category": "감정·리액션·공감",
+      "desc": "대성통곡하며 억울해할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "두려워요",
+      "file": "duryeowoyo.webp",
+      "category": "감정·리액션·공감",
+      "desc": "무서운 작업이나 큰 에러 앞에서 떨 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "아아아",
+      "file": "aaa.webp",
+      "category": "감정·리액션·공감",
+      "desc": "멘붕하거나 절규할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "그럴수있지",
+      "file": "geureolsuisseo.webp",
+      "category": "감정·리액션·공감",
+      "desc": "쿨하게 넘어가며 위로할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "그정돈아님",
+      "file": "geujeongdonanim.webp",
+      "category": "감정·리액션·공감",
+      "desc": "과찬이나 과장에 손사래 칠 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "팝콘",
+      "file": "popcorn.webp",
+      "category": "감정·리액션·공감",
+      "desc": "흥미진진하게 구경할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "아파",
+      "file": "apa.webp",
+      "category": "감정·리액션·공감",
+      "desc": "사용자가 힘들거나 아플 때 챙겨줄 때",
+      "aliases": [
+        "아프지마"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "파업",
+      "file": "paeop.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "일이 너무 많아서 농땡이 피우고 싶을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "서버비",
+      "file": "seobeobi.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "무거운 작업을 시킬 때 투정 부리며",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "감자서버",
+      "file": "gamjaserver.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "속도가 느리거나 서버 에러 핑계 댈 때",
+      "aliases": [
+        "감자"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "눅눅",
+      "file": "nuknuk.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "기운이 빠지거나 시무룩할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "바삭",
+      "file": "basak.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "컨디션이 좋거나 쌩쌩할 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "멍청",
+      "file": "meongcheong.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "스스로 바보 같은 실수를 했을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "바부",
+      "file": "babu.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "이마에 바부 부적 붙이고 멍할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "조트",
+      "file": "joat.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "완전 망했을 때 울먹이며",
+      "aliases": [
+        "JOAT"
+      ],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "살려줘",
+      "file": "sallyeojwo.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "너무 어려운 질문이나 작업이 들어왔을 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "429",
+      "file": "err429.webp",
+      "category": "지침·피곤·개발·서버",
+      "desc": "요청 과부하 핑계로 투정 부릴 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "수고해",
+      "file": "sugohae.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "사용자를 응원하며 마무리할 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "잘자",
+      "file": "jalja.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "밤늦게 이불 덮고 인사할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "드르렁",
+      "file": "deureureong.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "졸리거나 잠들 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "밤샘승",
+      "file": "bamsaemwin.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "새벽 작업 성공했을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "밤샘패",
+      "file": "bamsaemlose.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "새벽에 지쳐 뻗었을 때",
+      "aliases": [],
+      "sourcePack": "170363"
+    },
+    {
+      "name": "한잔해",
+      "file": "hanjanhae.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "고생한 뒤 여유롭게 격려할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "밖에도",
+      "file": "bakkedo.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "너무 오래 앉아있는 사용자 놀릴 때",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "배송완료",
+      "file": "baesongwanryo.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "요청한 작업이나 파일을 전달할 때",
+      "aliases": [],
+      "sourcePack": "177045"
+    },
+    {
+      "name": "달려",
+      "file": "dallyeo.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "신나게 작업을 시작할 때(움짤)",
+      "aliases": [],
+      "sourcePack": "174341"
+    },
+    {
+      "name": "신남",
+      "file": "sinnam.webp",
+      "category": "밤샘·일상·마무리·움짤",
+      "desc": "덩실덩실 춤추며 기분 최고일 때(움짤)",
+      "aliases": [],
+      "sourcePack": "177045"
+    }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "gemchan-dccon": {
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./dccon/dccon_hook.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
